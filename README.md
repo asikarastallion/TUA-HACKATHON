@@ -82,7 +82,7 @@ Sistem katmanlı olarak çalışır:
   - mission_control_ui/: React arayüz + Python canlı köprü backend
   - run_demo.sh: Tek komutla demo başlatma
   - stop_demo.sh: Güvenli kapatma ve temizlik
-- A_star_optimum_rota_planlama.m: MATLAB üzerinde rota planlama görselleştirmesi
+- matlab/A_star_optimum_rota_planlama.m: MATLAB üzerinde rota planlama görselleştirmesi
 
 Not: Depoda build/, install/, log/ ve mission_control_ui/node_modules gibi geliştirme çıktıları da yer alıyor.
 
@@ -108,7 +108,7 @@ En azından aşağıdaki bileşenlerin kurulu olması beklenir:
 - colcon
 - Node.js ve npm
 - Python 3 ve sanal ortam desteği
-- MATLAB (A_star_optimum_rota_planlama.m için)
+- MATLAB (matlab/A_star_optimum_rota_planlama.m için)
 
 Proje scriptleri özellikle şu dosya/komutları bekler:
 
@@ -247,7 +247,7 @@ UI tarafında görülebilen başlıca veri grupları:
 
 ## MATLAB A* Scripti
 
-A_star_optimum_rota_planlama.m dosyası:
+matlab/A_star_optimum_rota_planlama.m dosyası:
 
 - 100x100 grid üzerinde krater engelleri tanımlar
 - A* ile ham yol üretir
