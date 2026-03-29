@@ -1,0 +1,484 @@
+[0.009s] Invoking command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/asikarastallion/gz_ws/src/ardupilot_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/asikarastallion/gz_ws/install/ardupilot_gazebo
+[0.182s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.187s] [0mBuilding ardupilot_gazebo as an `ament_cmake` project.[0m
+[0.192s] -- Looking for gz-common5 -- found version 5.7.1
+[0.192s] -- Searching for dependencies of gz-common5
+[0.192s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.193s] -- Searching for dependencies of gz-utils2
+[0.193s] -- Looking for dlfcn.h - found
+[0.193s] -- Looking for libdl - found
+[0.199s] -- Checking for module 'uuid'
+[0.212s] --   Found uuid, version 2.39.3
+[0.240s] -- Looking for gz-common5 - found
+[0.240s] 
+[0.241s] -- Looking for gz-rendering8 -- found version 8.2.3
+[0.241s] -- Searching for dependencies of gz-rendering8
+[0.242s] -- Looking for gz-math7 -- found version 7.5.2
+[0.242s] -- Searching for dependencies of gz-math7
+[0.242s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.243s] -- Searching for <gz-math7> component [eigen3]
+[0.243s] -- Looking for gz-math7-eigen3 -- found version 7.5.2
+[0.244s] -- Searching for dependencies of gz-math7-eigen3
+[0.245s] -- Looking for gz-common5 -- found version 5.7.1
+[0.245s] -- Searching for dependencies of gz-common5
+[0.246s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.246s] -- Looking for dlfcn.h - found
+[0.246s] -- Looking for libdl - found
+[0.255s] -- Searching for <gz-common5> component [graphics]
+[0.255s] -- Looking for gz-common5-graphics -- found version 5.7.1
+[0.255s] -- Searching for dependencies of gz-common5-graphics
+[0.256s] -- Looking for gz-math7 -- found version 7.5.2
+[0.258s] -- Searching for <gz-common5> component [events]
+[0.258s] -- Looking for gz-common5-events -- found version 5.7.1
+[0.259s] -- Searching for dependencies of gz-common5-events
+[0.259s] -- Looking for gz-math7 -- found version 7.5.2
+[0.259s] -- Searching for <gz-common5> component [geospatial]
+[0.260s] -- Looking for gz-common5-geospatial -- found version 5.7.1
+[0.260s] -- Searching for dependencies of gz-common5-geospatial
+[0.261s] -- Looking for gz-math7 -- found version 7.5.2
+[0.262s] -- Looking for gz-common5 -- found version 5.7.1
+[0.263s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.263s] -- Searching for dependencies of gz-plugin2
+[0.263s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.263s] -- Searching for dependencies of gz-utils2
+[0.263s] -- Searching for <gz-utils2> component [cli]
+[0.263s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[0.264s] -- Searching for dependencies of gz-utils2-cli
+[0.264s] -- Searching for <gz-plugin2> component [all]
+[0.264s] -- Looking for all libraries of gz-plugin2 -- found version 2.0.4
+[0.265s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.265s] -- Looking for gz-plugin2-loader -- found version 2.0.4
+[0.265s] -- Searching for dependencies of gz-plugin2-loader
+[0.266s] -- Looking for gz-plugin2-register -- found version 2.0.4
+[0.266s] -- Searching for dependencies of gz-plugin2-register
+[0.267s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.269s] -- Looking for gz-rendering8 - found
+[0.269s] 
+[0.270s] -- Looking for gz-sim8 -- found version 8.10.0
+[0.270s] -- Searching for dependencies of gz-sim8
+[0.270s] -- Looking for sdformat14 -- found version 14.8.0
+[0.270s] -- Searching for dependencies of sdformat14
+[0.273s] -- Checking for module 'tinyxml2'
+[0.287s] --   Found tinyxml2, version 10.0.0
+[0.316s] -- Looking for gz-math7 -- found version 7.5.2
+[0.316s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.318s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.319s] -- Looking for gz-transport13 -- found version 13.5.0
+[0.319s] -- Searching for dependencies of gz-transport13
+[0.352s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[0.360s] -- Checking for module 'libzmq >= 4'
+[0.375s] --   Found libzmq, version 4.3.5
+[0.420s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.420s] -- Looking for gz-msgs10 -- found version 10.3.2
+[0.421s] -- Searching for dependencies of gz-msgs10
+[0.439s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.439s] -- Looking for gz-math7 -- found version 7.5.2
+[0.446s] -- Searching for <gz-transport13> component [log]
+[0.446s] -- Looking for gz-transport13-log -- found version 13.5.0
+[0.446s] -- Searching for dependencies of gz-transport13-log
+[0.447s] -- Searching for <gz-transport13> component [parameters]
+[0.447s] -- Looking for gz-transport13-parameters -- found version 13.5.0
+[0.447s] -- Searching for dependencies of gz-transport13-parameters
+[0.448s] -- Looking for gz-msgs10 -- found version 10.3.2
+[0.448s] -- Looking for gz-common5 -- found version 5.7.1
+[0.449s] -- Searching for dependencies of gz-common5
+[0.449s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.450s] -- Looking for dlfcn.h - found
+[0.450s] -- Looking for libdl - found
+[0.458s] -- Searching for <gz-common5> component [av]
+[0.458s] -- Looking for gz-common5-av -- found version 5.7.1
+[0.458s] -- Searching for dependencies of gz-common5-av
+[0.462s] -- Checking for module 'libswscale'
+[0.475s] --   Found libswscale, version 7.5.100
+[0.512s] -- Checking for module 'libavdevice >= 56.4.100'
+[0.526s] --   Found libavdevice, version 60.3.100
+[0.577s] -- Checking for module 'libavformat'
+[0.591s] --   Found libavformat, version 60.16.100
+[0.631s] -- Checking for module 'libavcodec'
+[0.644s] --   Found libavcodec, version 60.31.102
+[0.684s] -- Checking for module 'libavutil'
+[0.701s] --   Found libavutil, version 58.29.100
+[0.734s] -- Searching for <gz-common5> component [events]
+[0.734s] -- Searching for <gz-common5> component [graphics]
+[0.734s] -- Searching for <gz-common5> component [io]
+[0.735s] -- Looking for gz-common5-io -- found version 5.7.1
+[0.735s] -- Searching for dependencies of gz-common5-io
+[0.735s] -- Searching for <gz-common5> component [profiler]
+[0.735s] -- Looking for gz-common5-profiler -- found version 5.7.1
+[0.736s] -- Searching for dependencies of gz-common5-profiler
+[0.736s] -- Looking for gz-fuel_tools9 -- found version 9.1.1
+[0.736s] -- Searching for dependencies of gz-fuel_tools9
+[0.780s] -- Checking for module 'jsoncpp'
+[0.794s] --   Found jsoncpp, version 1.9.5
+[0.840s] -- Checking for module 'yaml-0.1'
+[0.856s] --   Found yaml-0.1, version 0.2.5
+[0.890s] -- Checking for module 'libzip'
+[0.906s] --   Found libzip, version 1.7.3
+[0.941s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.941s] -- Looking for gz-common5 -- found version 5.7.1
+[0.942s] -- Searching for dependencies of gz-common5
+[0.942s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.942s] -- Looking for dlfcn.h - found
+[0.942s] -- Looking for libdl - found
+[0.950s] -- Searching for <gz-common5> component [testing]
+[0.951s] -- Looking for gz-common5-testing -- found version 5.7.1
+[0.951s] -- Searching for dependencies of gz-common5-testing
+[0.952s] -- Looking for gz-math7 -- found version 7.5.2
+[0.953s] -- Looking for gz-msgs10 -- found version 10.3.2
+[0.954s] -- Looking for gz-gui8 -- found version 8.4.0
+[0.954s] -- Searching for dependencies of gz-gui8
+[0.980s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.980s] -- Looking for gz-math7 -- found version 7.5.2
+[0.980s] -- Looking for gz-common5 -- found version 5.7.1
+[0.981s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.981s] -- Looking for gz-transport13 -- found version 13.5.0
+[0.981s] -- Looking for gz-rendering8 -- found version 8.2.3
+[0.981s] -- Looking for gz-msgs10 -- found version 10.3.2
+[0.996s] -- Looking for gz-physics7 -- found version 7.6.0
+[0.996s] -- Searching for dependencies of gz-physics7
+[0.996s] -- Looking for gz-common5 -- found version 5.7.1
+[0.996s] -- Looking for gz-math7 -- found version 7.5.2
+[0.996s] -- Looking for gz-plugin2 -- found version 2.0.4
+[0.997s] -- Looking for gz-utils2 -- found version 2.2.1
+[0.998s] -- Searching for <gz-physics7> component [heightmap]
+[0.998s] -- Looking for gz-physics7-heightmap -- found version 7.6.0
+[0.998s] -- Searching for dependencies of gz-physics7-heightmap
+[0.998s] -- Looking for gz-common5 -- found version 5.7.1
+[0.998s] -- Searching for <gz-physics7> component [mesh]
+[0.999s] -- Looking for gz-physics7-mesh -- found version 7.6.0
+[0.999s] -- Searching for dependencies of gz-physics7-mesh
+[0.999s] -- Looking for gz-common5 -- found version 5.7.1
+[0.999s] -- Searching for <gz-physics7> component [sdf]
+[1.000s] -- Looking for gz-physics7-sdf -- found version 7.6.0
+[1.000s] -- Searching for dependencies of gz-physics7-sdf
+[1.000s] -- Looking for sdformat14 -- found version 14.8.0
+[1.001s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.001s] -- Searching for dependencies of gz-sensors8
+[1.018s] -- Looking for gz-math7 -- found version 7.5.2
+[1.018s] -- Looking for gz-common5 -- found version 5.7.1
+[1.018s] -- Looking for gz-transport13 -- found version 13.5.0
+[1.019s] -- Looking for gz-rendering8 -- found version 8.2.3
+[1.019s] -- Looking for gz-msgs10 -- found version 10.3.2
+[1.019s] -- Looking for sdformat14 -- found version 14.8.0
+[1.020s] -- Searching for <gz-sensors8> component [air_pressure]
+[1.020s] -- Looking for gz-sensors8-air_pressure -- found version 8.2.2
+[1.020s] -- Searching for dependencies of gz-sensors8-air_pressure
+[1.021s] -- Searching for <gz-sensors8> component [air_speed]
+[1.021s] -- Looking for gz-sensors8-air_speed -- found version 8.2.2
+[1.021s] -- Searching for dependencies of gz-sensors8-air_speed
+[1.021s] -- Searching for <gz-sensors8> component [altimeter]
+[1.021s] -- Looking for gz-sensors8-altimeter -- found version 8.2.2
+[1.022s] -- Searching for dependencies of gz-sensors8-altimeter
+[1.022s] -- Searching for <gz-sensors8> component [imu]
+[1.022s] -- Looking for gz-sensors8-imu -- found version 8.2.2
+[1.022s] -- Searching for dependencies of gz-sensors8-imu
+[1.023s] -- Searching for <gz-sensors8> component [force_torque]
+[1.023s] -- Looking for gz-sensors8-force_torque -- found version 8.2.2
+[1.023s] -- Searching for dependencies of gz-sensors8-force_torque
+[1.023s] -- Searching for <gz-sensors8> component [logical_camera]
+[1.023s] -- Looking for gz-sensors8-logical_camera -- found version 8.2.2
+[1.023s] -- Searching for dependencies of gz-sensors8-logical_camera
+[1.024s] -- Searching for <gz-sensors8> component [magnetometer]
+[1.024s] -- Looking for gz-sensors8-magnetometer -- found version 8.2.2
+[1.024s] -- Searching for dependencies of gz-sensors8-magnetometer
+[1.025s] -- Searching for <gz-sensors8> component [navsat]
+[1.025s] -- Looking for gz-sensors8-navsat -- found version 8.2.2
+[1.025s] -- Searching for dependencies of gz-sensors8-navsat
+[1.026s] -- Searching for <gz-sensors8> component [dvl]
+[1.026s] -- Looking for gz-sensors8-dvl -- found version 8.2.2
+[1.026s] -- Searching for dependencies of gz-sensors8-dvl
+[1.027s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.027s] -- Searching for dependencies of gz-sensors8
+[1.043s] -- Looking for gz-math7 -- found version 7.5.2
+[1.043s] -- Looking for gz-common5 -- found version 5.7.1
+[1.043s] -- Looking for gz-transport13 -- found version 13.5.0
+[1.044s] -- Looking for gz-rendering8 -- found version 8.2.3
+[1.044s] -- Looking for gz-msgs10 -- found version 10.3.2
+[1.044s] -- Looking for sdformat14 -- found version 14.8.0
+[1.045s] -- Searching for <gz-sensors8> component [rendering]
+[1.045s] -- Looking for gz-sensors8-rendering -- found version 8.2.2
+[1.045s] -- Searching for dependencies of gz-sensors8-rendering
+[1.046s] -- Searching for <gz-sensors8> component [rendering]
+[1.046s] -- Searching for <gz-sensors8> component [lidar]
+[1.046s] -- Looking for gz-sensors8-lidar -- found version 8.2.2
+[1.046s] -- Searching for dependencies of gz-sensors8-lidar
+[1.047s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.047s] -- Searching for <gz-sensors8> component [gpu_lidar]
+[1.048s] -- Looking for gz-sensors8-gpu_lidar -- found version 8.2.2
+[1.048s] -- Searching for dependencies of gz-sensors8-gpu_lidar
+[1.048s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.049s] -- Searching for <gz-sensors8> component [camera]
+[1.049s] -- Looking for gz-sensors8-camera -- found version 8.2.2
+[1.049s] -- Searching for dependencies of gz-sensors8-camera
+[1.049s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.050s] -- Searching for <gz-sensors8> component [boundingbox_camera]
+[1.050s] -- Looking for gz-sensors8-boundingbox_camera -- found version 8.2.2
+[1.050s] -- Searching for dependencies of gz-sensors8-boundingbox_camera
+[1.051s] -- Searching for <gz-sensors8> component [segmentation_camera]
+[1.051s] -- Looking for gz-sensors8-segmentation_camera -- found version 8.2.2
+[1.051s] -- Searching for dependencies of gz-sensors8-segmentation_camera
+[1.052s] -- Searching for <gz-sensors8> component [depth_camera]
+[1.052s] -- Looking for gz-sensors8-depth_camera -- found version 8.2.2
+[1.052s] -- Searching for dependencies of gz-sensors8-depth_camera
+[1.052s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.053s] -- Searching for <gz-sensors8> component [rgbd_camera]
+[1.053s] -- Looking for gz-sensors8-rgbd_camera -- found version 8.2.2
+[1.053s] -- Searching for dependencies of gz-sensors8-rgbd_camera
+[1.054s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.054s] -- Searching for <gz-sensors8> component [thermal_camera]
+[1.054s] -- Looking for gz-sensors8-thermal_camera -- found version 8.2.2
+[1.055s] -- Searching for dependencies of gz-sensors8-thermal_camera
+[1.055s] -- Looking for gz-sensors8 -- found version 8.2.2
+[1.055s] -- Searching for <gz-sensors8> component [wide_angle_camera]
+[1.056s] -- Looking for gz-sensors8-wide_angle_camera -- found version 8.2.2
+[1.056s] -- Searching for dependencies of gz-sensors8-wide_angle_camera
+[1.056s] -- Looking for gz-rendering8 -- found version 8.2.3
+[1.057s] -- Looking for gz-math7 -- found version 7.5.2
+[1.057s] -- Looking for gz-utils2 -- found version 2.2.1
+[1.074s] -- Looking for gz-sim8 - found
+[1.075s] 
+[1.075s] -- Compiling against Gazebo Harmonic
+[1.075s] -- RapidJSON found. Headers: /usr/include
+[1.170s] -- Configuring done (1.2s)
+[1.203s] -- Generating done (0.0s)
+[1.208s] -- Build files have been written to: /home/asikarastallion/gz_ws/build/ardupilot_gazebo
+[1.215s] Invoked command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/asikarastallion/gz_ws/src/ardupilot_gazebo -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/asikarastallion/gz_ws/install/ardupilot_gazebo
+[1.215s] Invoking command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/asikarastallion/gz_ws/build/ardupilot_gazebo -- -j16 -l16
+[1.262s] [ 30%] [32mBuilding CXX object CMakeFiles/ArduPilotPlugin.dir/src/ArduPilotPlugin.cc.o[0m
+[1.262s] [ 30%] [32mBuilding CXX object CMakeFiles/ParachutePlugin.dir/src/ParachutePlugin.cc.o[0m
+[1.262s] [ 30%] [32mBuilding CXX object CMakeFiles/GstCameraPlugin.dir/src/GstCameraPlugin.cc.o[0m
+[1.266s] [ 40%] [32mBuilding CXX object CMakeFiles/ArduPilotPlugin.dir/src/SocketUDP.cc.o[0m
+[1.267s] [ 60%] [32mBuilding CXX object CMakeFiles/CameraZoomPlugin.dir/src/CameraZoomPlugin.cc.o[0m
+[1.267s] [ 60%] [32mBuilding CXX object CMakeFiles/ArduPilotPlugin.dir/src/Util.cc.o[0m
+[7.840s] [ 70%] [32m[1mLinking CXX shared library libCameraZoomPlugin.so[0m
+[8.156s] [ 70%] Built target CameraZoomPlugin
+[8.212s] [ 80%] [32m[1mLinking CXX shared library libGstCameraPlugin.so[0m
+[8.263s] [ 90%] [32m[1mLinking CXX shared library libParachutePlugin.so[0m
+[8.518s] [ 90%] Built target ParachutePlugin
+[8.582s] [ 90%] Built target GstCameraPlugin
+[8.639s] [100%] [32m[1mLinking CXX shared library libArduPilotPlugin.so[0m
+[8.881s] [100%] Built target ArduPilotPlugin
+[8.891s] Invoked command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/asikarastallion/gz_ws/build/ardupilot_gazebo -- -j16 -l16
+[8.892s] Invoking command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/asikarastallion/gz_ws/build/ardupilot_gazebo
+[8.898s] -- Install configuration: ""
+[8.898s] -- Execute custom install script
+[8.898s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/lib/ardupilot_gazebo/libArduPilotPlugin.so
+[8.908s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/lib/ardupilot_gazebo/libParachutePlugin.so
+[8.918s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/lib/ardupilot_gazebo/libCameraZoomPlugin.so
+[8.926s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/lib/ardupilot_gazebo/libGstCameraPlugin.so
+[8.933s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/config/gazebo-iris-gimbal.parm
+[8.941s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/config/r1_rover.param
+[8.953s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_1d/meshes/base_arm.dae
+[8.963s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_1d/meshes/base_main.dae
+[8.972s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_1d/meshes/tilt.dae
+[8.981s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_1d/model.config
+[8.988s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_1d/model.sdf
+[8.995s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_2d/meshes/base_arm.dae
+[9.002s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_2d/meshes/base_main.dae
+[9.011s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_2d/meshes/tilt.dae
+[9.019s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_2d/model.config
+[9.028s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_2d/model.sdf
+[9.035s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/meshes/base_plate.dae
+[9.044s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/meshes/camera_enclosure.dae
+[9.052s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/meshes/roll_arm.dae
+[9.059s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/meshes/yaw_arm.dae
+[9.066s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/model.config
+[9.075s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/gimbal_small_3d/model.sdf
+[9.081s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_ardupilot/model.config
+[9.089s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_ardupilot/model.sdf
+[9.095s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_gimbal/model.config
+[9.102s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_gimbal/model.sdf
+[9.111s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_standoffs/meshes/iris.dae
+[9.119s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_standoffs/meshes/iris_prop_ccw.dae
+[9.129s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_standoffs/meshes/iris_prop_cw.dae
+[9.136s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_standoffs/model.config
+[9.143s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/iris_with_standoffs/model.sdf
+[9.153s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock0/meshes/lunar_rock0.glb
+[9.161s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock0/model.config
+[9.170s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock0/model.sdf
+[9.179s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock0/thumbnails/0.png
+[9.186s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock1/meshes/lunar_rock1.glb
+[9.195s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock1/model.config
+[9.203s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock1/model.sdf
+[9.210s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock1/thumbnails/0.png
+[9.220s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock10/meshes/lunar_rock10.glb
+[9.228s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock10/model.config
+[9.235s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock10/model.sdf
+[9.243s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock10/thumbnails/0.png
+[9.250s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock11/meshes/lunar_rock11.glb
+[9.257s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock11/model.config
+[9.266s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock11/model.sdf
+[9.273s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock11/thumbnails/0.png
+[9.281s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock12/meshes/lunar_rock12.glb
+[9.288s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock12/model.config
+[9.296s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock12/model.sdf
+[9.303s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock12/thumbnails/0.png
+[9.312s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock13/meshes/lunar_rock13.glb
+[9.320s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock13/model.config
+[9.330s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock13/model.sdf
+[9.336s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock13/thumbnails/0.png
+[9.343s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock14/meshes/lunar_rock14.glb
+[9.350s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock14/model.config
+[9.359s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock14/model.sdf
+[9.366s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock14/thumbnails/0.png
+[9.373s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock15/meshes/lunar_rock15.glb
+[9.380s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock15/model.config
+[9.387s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock15/model.sdf
+[9.395s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock15/thumbnails/0.png
+[9.402s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock2/meshes/lunar_rock2.glb
+[9.412s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock2/model.config
+[9.423s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock2/model.sdf
+[9.430s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock2/thumbnails/0.png
+[9.438s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock3/meshes/lunar_rock3.glb
+[9.445s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock3/model.config
+[9.454s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock3/model.sdf
+[9.462s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock3/thumbnails/0.png
+[9.470s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock4/meshes/lunar_rock4.glb
+[9.477s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock4/model.config
+[9.483s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock4/model.sdf
+[9.492s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock4/thumbnails/0.png
+[9.499s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock5/meshes/lunar_rock5.glb
+[9.505s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock5/model.config
+[9.512s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock5/model.sdf
+[9.521s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock5/thumbnails/0.png
+[9.528s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock6/meshes/lunar_rock6.glb
+[9.536s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock6/model.config
+[9.543s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock6/model.sdf
+[9.553s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock6/thumbnails/0.png
+[9.562s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock7/meshes/lunar_rock7.glb
+[9.569s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock7/model.config
+[9.575s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock7/model.sdf
+[9.583s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock7/thumbnails/0.png
+[9.592s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock8/meshes/lunar_rock8.glb
+[9.600s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock8/model.config
+[9.607s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock8/model.sdf
+[9.615s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock8/thumbnails/0.png
+[9.626s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock9/meshes/lunar_rock9.glb
+[9.636s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock9/model.config
+[9.644s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock9/model.sdf
+[9.652s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_rock9/thumbnails/0.png
+[9.660s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface0/meshes/lunar_surface0.glb
+[9.666s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface0/model.config
+[9.673s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface0/model.sdf
+[9.681s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface0/thumbnails/0.png
+[9.690s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface1/meshes/lunar_surface1.glb
+[9.701s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface1/model.config
+[9.710s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface1/model.sdf
+[9.718s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface1/thumbnails/0.png
+[9.726s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface2/meshes/lunar_surface2.glb
+[9.733s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface2/model.config
+[9.743s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface2/model.sdf
+[9.749s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface2/thumbnails/0.png
+[9.757s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface3/meshes/lunar_surface3.glb
+[9.764s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface3/model.config
+[9.772s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface3/model.sdf
+[9.780s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface3/thumbnails/0.png
+[9.787s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface4/meshes/lunar_surface4.glb
+[9.795s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface4/model.config
+[9.802s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface4/model.sdf
+[9.809s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/lunar_surface4/thumbnails/0.png
+[9.817s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock0/meshes/martian_rock0.glb
+[9.824s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock0/model.config
+[9.831s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock0/model.sdf
+[9.842s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock0/thumbnails/0.png
+[9.850s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock1/meshes/martian_rock1.glb
+[9.859s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock1/model.config
+[9.868s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock1/model.sdf
+[9.876s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock1/thumbnails/0.png
+[9.883s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock2/meshes/martian_rock2.glb
+[9.891s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock2/model.config
+[9.898s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock2/model.sdf
+[9.905s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock2/thumbnails/0.png
+[9.913s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock3/meshes/martian_rock3.glb
+[9.921s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock3/model.config
+[9.929s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock3/model.sdf
+[9.937s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_rock3/thumbnails/0.png
+[9.944s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface0/meshes/martian_surface0.glb
+[9.952s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface0/model.config
+[9.961s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface0/model.sdf
+[9.969s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface0/thumbnails/0.png
+[9.977s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface1/meshes/martian_surface1.glb
+[9.984s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface1/model.config
+[9.993s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface1/model.sdf
+[10.000s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface1/thumbnails/0.png
+[10.008s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface2/meshes/martian_surface2.glb
+[10.015s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface2/model.config
+[10.024s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface2/model.sdf
+[10.034s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface2/thumbnails/0.png
+[10.042s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface3/meshes/martian_surface3.glb
+[10.053s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface3/model.config
+[10.060s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface3/model.sdf
+[10.069s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface3/thumbnails/0.png
+[10.077s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface4/meshes/martian_surface4.glb
+[10.084s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface4/model.config
+[10.092s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface4/model.sdf
+[10.098s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/martian_surface4/thumbnails/0.png
+[10.106s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/parachute_small/meshes/parachute_small.dae
+[10.112s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/parachute_small/model.config
+[10.120s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/parachute_small/model.sdf
+[10.132s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/materials/scripts/model.material
+[10.141s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/materials/textures/R2_Albedo.jpg
+[10.149s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/materials/textures/R2_Albedo_eski.jpg
+[10.158s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/materials/textures/R2_Metalness.jpg
+[10.164s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/materials/textures/R2_Roughness.jpg
+[10.174s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/meshes/r2.dae
+[10.180s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/model.config
+[10.188s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/model.sdf
+[10.196s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/model_hold_alperen.sdf
+[10.205s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/thumbnails/1.jpg
+[10.213s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/thumbnails/2.jpg
+[10.223s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/thumbnails/3.jpg
+[10.229s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/thumbnails/4.jpg
+[10.238s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/perseverance/thumbnails/5.jpg
+[10.245s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_AmbientOcclusion.jpg
+[10.256s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_Color copy.jpg
+[10.265s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_Color.jpg
+[10.276s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_Displacement.jpg
+[10.285s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_NormalGL.jpg
+[10.293s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/Grass004_2K_Roughness.jpg
+[10.302s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/materials/textures/runway.png
+[10.309s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/meshes/airfield.dae
+[10.316s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/model.config
+[10.327s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/runway/model.sdf
+[10.335s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/solar_panel0/meshes/solar_panel0.glb
+[10.342s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/solar_panel0/model.config
+[10.352s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/solar_panel0/model.sdf
+[10.360s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/solar_panel0/thumbnails/0.png
+[10.369s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/materials/textures/wing.png
+[10.376s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/meshes/parachute_small.dae
+[10.384s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/meshes/wing.dae
+[10.395s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/model.config
+[10.402s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/model.sdf
+[10.408s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/thumbnails/1.png
+[10.416s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/thumbnails/2.png
+[10.425s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/thumbnails/3.png
+[10.433s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/thumbnails/4.png
+[10.442s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr/thumbnails/5.png
+[10.449s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr_with_ardupilot/model.config
+[10.460s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr_with_ardupilot/model.sdf
+[10.469s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr_with_parachute/model.config
+[10.478s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/models/zephyr_with_parachute/model.sdf
+[10.486s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/gimbal.sdf
+[10.495s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/iris_runway.sdf
+[10.505s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/iris_warehouse.sdf
+[10.511s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/moon.sdf
+[10.518s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/zephyr_parachute.sdf
+[10.526s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/worlds/zephyr_runway.sdf
+[10.534s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/ardupilot_gazebo.dsv
+[10.542s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/ardupilot_gazebo.sh
+[10.553s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ament_index/resource_index/package_run_dependencies/ardupilot_gazebo
+[10.561s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ament_index/resource_index/parent_prefix_path/ardupilot_gazebo
+[10.568s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/ament_prefix_path.sh
+[10.575s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/ament_prefix_path.dsv
+[10.583s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/path.sh
+[10.591s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/environment/path.dsv
+[10.601s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/local_setup.bash
+[10.610s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/local_setup.sh
+[10.619s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/local_setup.zsh
+[10.627s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/local_setup.dsv
+[10.633s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/package.dsv
+[10.641s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ament_index/resource_index/packages/ardupilot_gazebo
+[10.649s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/cmake/ardupilot_gazeboConfig.cmake
+[10.661s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/cmake/ardupilot_gazeboConfig-version.cmake
+[10.667s] -- Symlinking: /home/asikarastallion/gz_ws/install/ardupilot_gazebo/share/ardupilot_gazebo/package.xml
+[10.677s] Invoked command in '/home/asikarastallion/gz_ws/build/ardupilot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/asikarastallion/gz_ws/build/ardupilot_gazebo

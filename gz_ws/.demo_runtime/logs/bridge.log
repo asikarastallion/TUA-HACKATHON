@@ -1,0 +1,5 @@
+
+> mission_control_ui@0.0.0 bridge
+> ../.venv/bin/python backend/live_bridge.py --host 127.0.0.1 --port 8765
+
+[INFO] [1774777013.243652177] [mission_ui_live_bridge]: Mission UI live bridge websocket listening on ws://127.0.0.1:8765

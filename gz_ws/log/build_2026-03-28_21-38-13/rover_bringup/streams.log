@@ -1,0 +1,44 @@
+[0.016s] Invoking command in '/home/asikarastallion/gz_ws/build/rover_bringup': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/asikarastallion/gz_ws/src/rover_bringup -DCMAKE_INSTALL_PREFIX=/home/asikarastallion/gz_ws/install/rover_bringup
+[0.154s] -- The C compiler identification is GNU 13.3.0
+[0.250s] -- The CXX compiler identification is GNU 13.3.0
+[0.282s] -- Detecting C compiler ABI info
+[0.389s] -- Detecting C compiler ABI info - done
+[0.396s] -- Check for working C compiler: /usr/lib/ccache/cc - skipped
+[0.398s] -- Detecting C compile features
+[0.398s] -- Detecting C compile features - done
+[0.414s] -- Detecting CXX compiler ABI info
+[0.527s] -- Detecting CXX compiler ABI info - done
+[0.535s] -- Check for working CXX compiler: /usr/lib/ccache/c++ - skipped
+[0.535s] -- Detecting CXX compile features
+[0.536s] -- Detecting CXX compile features - done
+[0.545s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.710s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.939s] Error parsing '/home/asikarastallion/gz_ws/src/rover_bringup/package.xml':
+[5.215s] Traceback (most recent call last):
+[5.215s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 150, in <module>
+[5.215s]     main()
+[5.215s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 53, in main
+[5.215s]     raise e
+[5.215s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 49, in main
+[5.215s]     package = parse_package_string(
+[5.215s]               ^^^^^^^^^^^^^^^^^^^^^
+[5.215s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 788, in parse_package_string
+[5.215s]     pkg.validate(warnings=warnings)
+[5.216s]   File "/usr/lib/python3/dist-packages/catkin_pkg/package.py", line 330, in validate
+[5.216s]     raise InvalidPackage('\n'.join(errors), self.filename)
+[5.216s] catkin_pkg.package.InvalidPackage: Error(s) in package '/home/asikarastallion/gz_ws/src/rover_bringup/package.xml':
+[5.216s] Invalid email "asikarastallion@localhost" for person "asikarastallion"
+[5.274s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[5.274s]   execute_process(/usr/bin/python3
+[5.274s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[5.274s]   /home/asikarastallion/gz_ws/src/rover_bringup/package.xml
+[5.274s]   /home/asikarastallion/gz_ws/build/rover_bringup/ament_cmake_core/package.cmake)
+[5.274s]   returned error code 1
+[5.274s] Call Stack (most recent call first):
+[5.274s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[5.274s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)
+[5.274s]   CMakeLists.txt:11 (ament_package)
+[5.274s] 
+[5.275s] [0m
+[5.275s] -- Configuring incomplete, errors occurred!
+[5.282s] Invoked command in '/home/asikarastallion/gz_ws/build/rover_bringup' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/asikarastallion/gz_ws/src/rover_bringup -DCMAKE_INSTALL_PREFIX=/home/asikarastallion/gz_ws/install/rover_bringup

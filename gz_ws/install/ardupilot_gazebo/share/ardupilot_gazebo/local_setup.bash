@@ -1,0 +1,1 @@
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/ament_cmake_environment_hooks/local_setup.bash

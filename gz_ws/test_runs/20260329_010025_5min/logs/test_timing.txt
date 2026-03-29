@@ -1,0 +1,4 @@
+start_epoch=1774735281
+phase1_mapping_begin=1774735281
+phase2_nav_begin=1774735419
+phase2_nav_retry_begin=1774735558

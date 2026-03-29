@@ -1,0 +1,43 @@
+-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/asikarastallion/gz_ws/build/rover_bringup
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/__pycache__/continuous_nav2_manager.cpython-312.pyc
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/__pycache__/full_autonomy.launch.cpython-312.pyc
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/__pycache__/graceful_shutdown_helper.cpython-312.pyc
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/continuous_nav2_manager.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/full_autonomy.launch.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/graceful_shutdown_helper.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/gz_bridge.launch.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/nav2.launch.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/nav2_prep.launch.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/launch/slam.launch.py
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/bt_navigator.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/controller.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/costmap_common.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/ekf.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/global_costmap.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/local_costmap.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/nav2_params.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/planner.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/config/slam_toolbox.yaml
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/rviz/nav2.rviz
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/rviz/slam.rviz
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/ament_index/resource_index/package_run_dependencies/rover_bringup
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/ament_index/resource_index/parent_prefix_path/rover_bringup
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/environment/ament_prefix_path.sh
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/environment/ament_prefix_path.dsv
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/environment/path.sh
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/environment/path.dsv
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/local_setup.bash
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/local_setup.sh
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/local_setup.zsh
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/local_setup.dsv
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/package.dsv
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/ament_index/resource_index/packages/rover_bringup
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/cmake/rover_bringupConfig.cmake
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/cmake/rover_bringupConfig-version.cmake
+-- Symlinking: /home/asikarastallion/gz_ws/install/rover_bringup/share/rover_bringup/package.xml

@@ -1,0 +1,13 @@
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/uninstall.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/ardupilot_gazebo_uninstall.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/ArduPilotPlugin.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/ParachutePlugin.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/CameraZoomPlugin.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/GstCameraPlugin.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/test.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/edit_cache.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/rebuild_cache.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/list_install_components.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/install.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/install/local.dir
+/home/asikarastallion/gz_ws/build/ardupilot_gazebo/CMakeFiles/install/strip.dir

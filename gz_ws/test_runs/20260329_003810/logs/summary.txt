@@ -1,0 +1,45 @@
+Controlled 60-second autonomous test summary
+
+Run folder: /home/asikarastallion/gz_ws/test_runs/20260329_003810
+Stack launch: ros2 launch rover_bringup full_autonomy.launch.py
+
+Startup verification:
+- /scan: alive
+- /odometry/filtered: alive
+- /map: alive
+- /tf: alive
+- /navigate_to_pose action: available
+
+Map-growth phase motion pattern:
+- 8 s forward: /cmd_vel linear.x=0.15
+- 6 s slight turn: /cmd_vel linear.x=0.05 angular.z=0.35
+- 8 s forward: /cmd_vel linear.x=0.15
+- stop command sent
+
+Map size after mapping (/map_metadata):
+- width: 709
+- height: 803
+- resolution: 0.05000000074505806
+- origin: x=-22.113338652009592 y=-23.708866536486664
+
+Autonomous goal attempts:
+- Goal1 attempted (map frame): x=4.3867 y=6.3411
+  - goal accepted
+  - planner repeatedly failed to create valid plan, recoveries triggered (spin/backup/wait), no terminal action result recorded before timeout
+- Goal2 attempted (map frame): x=-4.4633 y=-3.7089
+  - goal accepted
+  - planner failures continued, recoveries triggered, no terminal action result recorded before timeout
+
+Navigation outcome:
+- Autonomous navigation did not reach a confirmed terminal success during the 60-second session.
+- Obstacle/collision behavior was observed via collision monitor approach/normal-operation transitions and recovery actions.
+
+Warnings/errors observed:
+- intermittent TF time-jump and transform lookup/extrapolation warnings
+- planner_server: failed to create plan with tolerance 0.5 for both attempted goals
+- behavior_server: spin/backup exceeded time allowance in some recovery cycles
+
+Artifacts:
+- map: /home/asikarastallion/gz_ws/test_runs/20260329_003810/map/final_map.yaml and .pgm
+- bag: /home/asikarastallion/gz_ws/test_runs/20260329_003810/bag/run
+- logs: /home/asikarastallion/gz_ws/test_runs/20260329_003810/logs

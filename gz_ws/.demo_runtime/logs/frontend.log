@@ -1,0 +1,8 @@
+
+> mission_control_ui@0.0.0 dev
+> vite --host 127.0.0.1 --port 4173 --strictPort
+
+
+  VITE v5.4.21  ready in 280 ms
+
+  ➜  Local:   http://127.0.0.1:4173/

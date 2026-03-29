@@ -1,0 +1,106 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-79fc9c49f616d70e5c17.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.10.2"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ardupilot_gazebo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ArduPilotPlugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ArduPilotPlugin-0ffeb6540d8ad337d1ea.json",
+					"name" : "ArduPilotPlugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "CameraZoomPlugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-CameraZoomPlugin-dcb12440f88061983fb2.json",
+					"name" : "CameraZoomPlugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GstCameraPlugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GstCameraPlugin-a77ae45800e8d5ca5560.json",
+					"name" : "GstCameraPlugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParachutePlugin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParachutePlugin-0c18f617df156955c3c1.json",
+					"name" : "ParachutePlugin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ardupilot_gazebo_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ardupilot_gazebo_uninstall-50dc899363913b9e0988.json",
+					"name" : "ardupilot_gazebo_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-634a380480d83bdf985d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/asikarastallion/gz_ws/build/ardupilot_gazebo",
+		"source" : "/home/asikarastallion/gz_ws/src/ardupilot_gazebo"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

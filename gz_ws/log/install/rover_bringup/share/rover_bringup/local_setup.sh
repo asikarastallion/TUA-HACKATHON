@@ -1,0 +1,1 @@
+/home/asikarastallion/gz_ws/build/rover_bringup/ament_cmake_environment_hooks/local_setup.sh
