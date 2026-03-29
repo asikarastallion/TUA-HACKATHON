@@ -31,6 +31,28 @@ sağlamaktır.
   - /mission/emergency_stop
 - MATLAB scripti ile A* arama + spline yumuşatma + görsel görev animasyonu
 
+## Görsel Anlatım
+
+Bu bölüm, sistemin üç kritik yönünü görsel olarak açıklar: algoritma tarafı, simülasyon algısı ve saha davranışı.
+
+### 1) A* ve Yumuşatılmış Rota Sonucu
+
+Bu görsel, MATLAB tarafında üretilen ham A* yolunun spline ile yumuşatılmış versiyona nasıl dönüştüğünü anlatır. Operasyonel açıdan bu adım, aracın daha az keskin manevra ile daha stabil ilerlemesine yardımcı olur.
+
+![A* ve yumuşatılmış rota](docs/images/a_star_rota_planlama.png)
+
+### 2) Lidar Algısı ve Engel Farkındalığı
+
+Bu görsel, Gazebo ortamındaki lidar algısını ve engel yoğunluğu olan bölgelerde sensör temelli karar üretimini temsil eder. Nav2 ve yerel kaçınma davranışları için kritik veri kaynağıdır.
+
+![Gazebo lidar görünümü](docs/images/gazebo_lidar.png)
+
+### 3) Otonom Rover Görev Koşusu
+
+Bu görsel, roverın Ay yüzeyi benzeri arazide görev akışını sürdürdüğü simülasyon anını gösterir. Haritalama, hedefe yönelim ve görev sürekliliği aynı sahnede takip edilebilir.
+
+![Gazebo otonom rover görünümü](docs/images/gazebo_otonom_rover.png)
+
 ## Mimari Genel Bakış
 
 Sistem katmanlı olarak çalışır:
